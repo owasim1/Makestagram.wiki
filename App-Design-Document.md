@@ -20,13 +20,13 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+To be able to share your photo's easily to a social media platform, either privately or publicly. Or scroll through different photos posted by your friends to see what they are up to or what they had been doing.
 
 #### Audience
-[who is this app targeting?]
+The audience is anyone who loves sharing and viewing photos.
 
 #### Experience
-[how will your users interact with this app?]
+When somebody opens this app, the first thing they will do is browse through the home feed where everyone has posted their photos. These photos could be anything from, personal pictures and selfies to random quotes found on google. 
 
 [Back to top ^](#)
 
@@ -35,7 +35,13 @@
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* 
+- The login screen
+- The create username screen
+- The home screen
+- Find friends screen
+- The camera screen
+
 
 #### External services
 * [list which APIs or external services will your app use?]
