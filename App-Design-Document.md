@@ -35,7 +35,8 @@ When somebody opens this app, the first thing they will do is browse through the
 ### Technical
 
 #### Screens
-* The login screen - The create username screen
+- The login screen 
+- The create username screen
 - The home screen
 - Find friends screen
 - The camera screen
